@@ -1,0 +1,13 @@
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common\bin\Release\net8.0\win-x64\Metlife.DPSOnline.Common.deps.json
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common\bin\Release\net8.0\win-x64\Metlife.DPSOnline.Common.dll
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common\bin\Release\net8.0\win-x64\Metlife.DPSOnline.Common.pdb
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common\obj\Release\net8.0\win-x64\Metlife.DPSOnline.Common.csproj.AssemblyReference.cache
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common\obj\Release\net8.0\win-x64\Metlife.DPSOnline.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common\obj\Release\net8.0\win-x64\Metlife.DPSOnline.Common.AssemblyInfoInputs.cache
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common\obj\Release\net8.0\win-x64\Metlife.DPSOnline.Common.AssemblyInfo.cs
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common\obj\Release\net8.0\win-x64\Metlife.DPSOnline.Common.csproj.CoreCompileInputs.cache
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common\obj\Release\net8.0\win-x64\Metlife.DPSOnline.Common.sourcelink.json
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common\obj\Release\net8.0\win-x64\Metlife.DPSOnline.Common.dll
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common\obj\Release\net8.0\win-x64\refint\Metlife.DPSOnline.Common.dll
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common\obj\Release\net8.0\win-x64\Metlife.DPSOnline.Common.pdb
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common\obj\Release\net8.0\win-x64\ref\Metlife.DPSOnline.Common.dll

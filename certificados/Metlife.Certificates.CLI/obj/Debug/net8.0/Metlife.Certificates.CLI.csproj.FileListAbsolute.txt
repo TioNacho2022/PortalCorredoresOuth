@@ -1,0 +1,197 @@
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\appsettings.json
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.CLI.exe
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.CLI.deps.json
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.CLI.runtimeconfig.json
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.CLI.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.CLI.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Dapper.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Dapper.Oracle.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\FluentValidation.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Hosting.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Http.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Http.Features.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.WebUtilities.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Bcl.Memory.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Http.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Net.Http.Headers.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Oracle.EntityFrameworkCore.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Serilog.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Serilog.Extensions.Hosting.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Serilog.Extensions.Logging.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Serilog.Settings.Configuration.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Serilog.Sinks.Console.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Serilog.Sinks.File.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.Application.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.Common.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.Infrastructure.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.Application.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.Common.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.Infrastructure.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.csproj.AssemblyReference.cache
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.AssemblyInfoInputs.cache
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.AssemblyInfo.cs
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.csproj.CoreCompileInputs.cache
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.sourcelink.json
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife..2ED5118A.Up2Date
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\obj\Debug\net8.0\refint\Metlife.Certificates.CLI.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.genruntimeconfig.cache
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.CLI\obj\Debug\net8.0\ref\Metlife.Certificates.CLI.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\appsettings.json
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.CLI.exe
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.CLI.deps.json
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.CLI.runtimeconfig.json
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.CLI.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.CLI.pdb
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Dapper.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Dapper.Oracle.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\FluentValidation.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Hosting.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Hosting.Abstractions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Http.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Http.Abstractions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Http.Extensions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.Http.Features.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.AspNetCore.WebUtilities.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Bcl.Memory.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.CommandLine.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Http.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Microsoft.Net.Http.Headers.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Oracle.EntityFrameworkCore.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Oracle.ManagedDataAccess.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Serilog.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Serilog.Extensions.Hosting.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Serilog.Extensions.Logging.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Serilog.Settings.Configuration.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Serilog.Sinks.Console.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Serilog.Sinks.File.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\System.Diagnostics.PerformanceCounter.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\System.DirectoryServices.Protocols.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.PerformanceCounter.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.Application.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.Common.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.Infrastructure.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.Application.pdb
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.Common.pdb
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\bin\Debug\net8.0\Metlife.Certificates.Infrastructure.pdb
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.csproj.AssemblyReference.cache
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.GeneratedMSBuildEditorConfig.editorconfig
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.AssemblyInfoInputs.cache
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.AssemblyInfo.cs
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.csproj.CoreCompileInputs.cache
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife..2ED5118A.Up2Date
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\obj\Debug\net8.0\refint\Metlife.Certificates.CLI.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.pdb
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\obj\Debug\net8.0\Metlife.Certificates.CLI.genruntimeconfig.cache
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.CLI\obj\Debug\net8.0\ref\Metlife.Certificates.CLI.dll

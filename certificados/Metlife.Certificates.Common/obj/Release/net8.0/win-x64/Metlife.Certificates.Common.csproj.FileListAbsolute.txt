@@ -1,0 +1,13 @@
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Common\bin\Release\net8.0\win-x64\Metlife.Certificates.Common.deps.json
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Common\bin\Release\net8.0\win-x64\Metlife.Certificates.Common.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Common\bin\Release\net8.0\win-x64\Metlife.Certificates.Common.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Common\obj\Release\net8.0\win-x64\Metlife.Certificates.Common.csproj.AssemblyReference.cache
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Common\obj\Release\net8.0\win-x64\Metlife.Certificates.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Common\obj\Release\net8.0\win-x64\Metlife.Certificates.Common.AssemblyInfoInputs.cache
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Common\obj\Release\net8.0\win-x64\Metlife.Certificates.Common.AssemblyInfo.cs
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Common\obj\Release\net8.0\win-x64\Metlife.Certificates.Common.csproj.CoreCompileInputs.cache
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Common\obj\Release\net8.0\win-x64\Metlife.Certificates.Common.sourcelink.json
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Common\obj\Release\net8.0\win-x64\Metlife.Certificates.Common.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Common\obj\Release\net8.0\win-x64\refint\Metlife.Certificates.Common.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Common\obj\Release\net8.0\win-x64\Metlife.Certificates.Common.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Common\obj\Release\net8.0\win-x64\ref\Metlife.Certificates.Common.dll

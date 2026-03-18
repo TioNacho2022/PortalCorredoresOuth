@@ -1,0 +1,16 @@
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\bin\Release\net8.0\win-x64\Metlife.Certificates.Infrastructure.deps.json
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\bin\Release\net8.0\win-x64\Metlife.Certificates.Infrastructure.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\bin\Release\net8.0\win-x64\Metlife.Certificates.Infrastructure.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\bin\Release\net8.0\win-x64\Metlife.Certificates.Common.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\bin\Release\net8.0\win-x64\Metlife.Certificates.Common.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\obj\Release\net8.0\win-x64\Metlife.Certificates.Infrastructure.csproj.AssemblyReference.cache
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\obj\Release\net8.0\win-x64\Metlife.Certificates.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\obj\Release\net8.0\win-x64\Metlife.Certificates.Infrastructure.AssemblyInfoInputs.cache
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\obj\Release\net8.0\win-x64\Metlife.Certificates.Infrastructure.AssemblyInfo.cs
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\obj\Release\net8.0\win-x64\Metlife.Certificates.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\obj\Release\net8.0\win-x64\Metlife.Certificates.Infrastructure.sourcelink.json
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\obj\Release\net8.0\win-x64\Metlife..ADAF2559.Up2Date
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\obj\Release\net8.0\win-x64\Metlife.Certificates.Infrastructure.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\obj\Release\net8.0\win-x64\refint\Metlife.Certificates.Infrastructure.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\obj\Release\net8.0\win-x64\Metlife.Certificates.Infrastructure.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Infrastructure\obj\Release\net8.0\win-x64\ref\Metlife.Certificates.Infrastructure.dll

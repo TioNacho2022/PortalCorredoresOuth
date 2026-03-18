@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Metlife.Certificates.Common\Metlife.Certificates.Common.csproj" />
+    <ProjectReference Include="..\Metlife.Certificates.Infrastructure\Metlife.Certificates.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,35 @@
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Application.deps.json
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Application.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Application.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Common.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Infrastructure.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Common.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Infrastructure.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.csproj.AssemblyReference.cache
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.AssemblyInfoInputs.cache
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.AssemblyInfo.cs
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.csproj.CoreCompileInputs.cache
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.sourcelink.json
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife..9D2D8F7B.Up2Date
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\obj\Debug\net8.0\refint\Metlife.Certificates.Application.dll
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.pdb
+C:\Oscar\Desarrollo\Azure\.net\8872_LEGMOD_UTILS_API\Metlife.Certificates.Application\obj\Debug\net8.0\ref\Metlife.Certificates.Application.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Application.deps.json
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Application.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Application.pdb
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Common.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Infrastructure.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Common.pdb
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\bin\Debug\net8.0\Metlife.Certificates.Infrastructure.pdb
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.csproj.AssemblyReference.cache
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.GeneratedMSBuildEditorConfig.editorconfig
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.AssemblyInfoInputs.cache
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.AssemblyInfo.cs
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.csproj.CoreCompileInputs.cache
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife..9D2D8F7B.Up2Date
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\obj\Debug\net8.0\refint\Metlife.Certificates.Application.dll
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\obj\Debug\net8.0\Metlife.Certificates.Application.pdb
+c:\Oscar\Informacion General\certificados\Metlife.Certificates.Application\obj\Debug\net8.0\ref\Metlife.Certificates.Application.dll

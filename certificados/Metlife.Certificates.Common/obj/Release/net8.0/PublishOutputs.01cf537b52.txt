@@ -1,0 +1,7 @@
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\publicacion\Metlife.DPSOnline.Common.dll
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\publicacion\Metlife.DPSOnline.Common.deps.json
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\publicacion\Metlife.DPSOnline.Common.pdb
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\publicacion\Microsoft.Extensions.Configuration.dll
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\publicacion\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\publicacion\Microsoft.Extensions.Configuration.Binder.dll
+C:\Oscar\Desarrollo\Azure\9373_DPS_SYSTEM_API\publicacion\Microsoft.Extensions.Primitives.dll

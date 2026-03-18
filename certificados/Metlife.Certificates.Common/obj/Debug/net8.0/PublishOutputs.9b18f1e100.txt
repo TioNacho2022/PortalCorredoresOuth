@@ -1,0 +1,10 @@
+C:\Oscar\Desarrollo\Azure\VeraCode\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common.dll
+C:\Oscar\Desarrollo\Azure\VeraCode\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common.deps.json
+C:\Oscar\Desarrollo\Azure\VeraCode\9373_DPS_SYSTEM_API\Metlife.DPSOnline.Common.pdb
+C:\Oscar\Desarrollo\Azure\VeraCode\9373_DPS_SYSTEM_API\FluentValidation.dll
+C:\Oscar\Desarrollo\Azure\VeraCode\9373_DPS_SYSTEM_API\FluentValidation.DependencyInjectionExtensions.dll
+C:\Oscar\Desarrollo\Azure\VeraCode\9373_DPS_SYSTEM_API\Microsoft.Extensions.Configuration.dll
+C:\Oscar\Desarrollo\Azure\VeraCode\9373_DPS_SYSTEM_API\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\VeraCode\9373_DPS_SYSTEM_API\Microsoft.Extensions.Configuration.Binder.dll
+C:\Oscar\Desarrollo\Azure\VeraCode\9373_DPS_SYSTEM_API\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Oscar\Desarrollo\Azure\VeraCode\9373_DPS_SYSTEM_API\Microsoft.Extensions.Primitives.dll
